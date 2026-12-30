@@ -71,7 +71,7 @@ $("#pre").onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormDat
 $("#list").onclick=e=>{const b=e.target,id=+b.dataset.del;if(!id)return;if(b.textContent=="Delete"){b.textContent="Pakka? Dobara dabao";return}S.trades=S.trades.filter(t=>t.id!=id);save();draw()};
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab,nav button").forEach(x=>x.classList.remove("on"));b.classList.add("on");$("#"+b.dataset.t).classList.add("on")});
 $("#next").onclick=()=>{S.n++;save();story()};
-$("#backup").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:"application/json"}));a.download="tradeguru-backup.json";a.click()};
+$("#backup").onclick=()=>{if(window.Android){alert(Android.save(JSON.stringify(S))?"Backup Download folder mein save ho gaya.":"Backup save nahi hua.");return}const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:"application/json"}));a.download="tradeguru-backup.json";a.click()};
 $("#restore").onchange=async e=>{try{const j=JSON.parse(await e.target.files[0].text());if(!j.rules||!Array.isArray(j.trades))throw 0;S=j;if(await save())location.reload()}catch(x){alert("Ye sahi backup file nahi hai.")}};
 if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 (async()=>{
