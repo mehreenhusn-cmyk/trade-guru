@@ -1,13 +1,14 @@
 <!doctype html><html lang="hi-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trade Guru</title><link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.json">
 <style>.drop{display:block;text-align:center;padding:30px;border:3px dashed var(--go);border-radius:16px;font-weight:700}.drop input{display:none}.row img{max-width:31%;margin:2px}summary{padding:12px 0;font-weight:700}article{white-space:pre-line;margin:10px 0}</style></head><body>
 <header><h1>Trade Guru</h1></header><main>
-<section id="home" class="tab on"><div id="signal"></div><div id="stats"></div><h2>Aaj ki kahani</h2><article id="story"></article><button id="next">Ek aur sunao</button></section>
+<section id="home" class="tab on"><article id="total"></article><article id="line"></article><div id="signal"></div><div id="stats"></div><h2>Aaj ki kahani</h2><article id="story"></article><button id="next">Ek aur sunao</button></section>
 <section id="add" class="tab"><h2>Trade daalo</h2><label class="drop">Screenshots chuno (ek ya zyada)<input id="shots" type="file" accept="image/*" multiple></label>
 <label><input id="one" type="checkbox" style="width:auto"> Ye sab photos ek hi trade ki hain</label><p id="msg" role="status"></p><div id="drafts"></div>
 <details><summary>Trade lene se pehle check</summary><form id="pre"><label>Mann<select name="mood"><option>Shaant</option><option>Dar</option><option>FOMO</option><option>Loss recover karna hai</option><option>Bore ho raha hoon</option></select></label>
 <label>EMA trend trade ki direction mein hai?<select name="ema"><option>Nahi</option><option>Haan</option></select></label><label>Stop-loss tay hai?<select name="sl"><option>Nahi</option><option>Haan</option></select></label>
 <label>Market<select name="m"><option value="india">India</option><option value="gold">Gold</option><option value="crypto">Crypto</option></select></label><button>Check karo</button></form><p id="verdict" role="status"></p></details></section>
+<section id="guide" class="tab"></section>
 <section id="log" class="tab"><h2>Journal</h2><div id="list"></div></section>
 <section id="set" class="tab"><h2>Rules</h2><div id="rules"></div><button id="backup">Backup download karo</button><label>Backup wapas laao<input id="restore" type="file" accept=".json"></label></section></main>
-<nav><button data-t="home" class="on">Aaj</button><button data-t="add">Trade</button><button data-t="log">Journal</button><button data-t="set">Rules</button></nav>
-<script src="lessons.js?v=3"></script><script src="app.js?v=4"></script></body></html>
+<nav><button data-t="home" class="on">Aaj</button><button data-t="add">Trade</button><button data-t="guide">Setup</button><button data-t="log">Journal</button><button data-t="set">Rules</button></nav>
+<script src="lessons.js?v=3"></script><script src="app.js?v=4"></script><script src="extra.js?v=1"></script></body></html>
