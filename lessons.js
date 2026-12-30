@@ -1,11 +1,19 @@
-const LESSONS=[
-["Over-trading","Khaali baithe ho to har candle setup lagti hai. Trade tabhi lo jab likha hua rule match ho."],
-["Revenge trade","Loss ke baad dimaag paisa turant wapas chahta hai. Screen band karo, 30 minute walk karo."],
-["FOMO","Bhaag chuki move ke peeche stop-loss door ho jata hai. Agla setup aane do."],
-["Position size","Pehle tay karo kitna haar sakte ho, phir quantity nikalo."],
-["Jeet ke baad","Lagatar profit se size badhane ka mann karta hai. Rules wahi rakho."],
-["Stop-loss","Stop-loss door khiskana matlab chhote loss ko bada banane ki ijazat dena."],
-["Leverage","10x par 10% ulta move poora margin le ja sakta hai, aksar usse pehle hi liquidation."],
-["No trade","Setup nahi mila to trade na lena bhi sahi kaam hai."]];
-const TOPICS=["Loss_aversion","Overconfidence_effect","Fear_of_missing_out","Gambler's_fallacy","Disposition_effect","Sunk_cost","Confirmation_bias","Candlestick_chart","Support_and_resistance","Moving_average","Head_and_shoulders_(chart_pattern)","Double_top_and_double_bottom","Risk–return_spectrum","Decision_fatigue","Kelly_criterion","Drawdown_(economics)"];
-const BREAKS=["20 minute walk","Gym ya pushups","Ek achhi movie","Family ya dost se baat","Koi nayi skill, 30 minute","Kitaab ke 10 page"];
+const STORY={
+win:["Ravi ne subah ₹800 kamaye. Dopahar ko socha ek aur. Shaam tak ₹800 bhi gaye aur ₹600 upar se. Uska pehla trade sahi tha, ruk na paana galat tha.",
+"Ek machhuare ka jaal bhar gaya. Lalach mein aur daala, bhari jaal phat gaya. Jo pakad liya, usse ghar le jao.",
+"Sana ne profit ke baad phone rakha aur maa ke saath chai pi. Market kal bhi khula. Wo waqt dobara nahi milta.",
+"Arjun teen din jeeta, chauthe din size teen guna kar diya. Ek trade teeno din le gaya. Jeet ke baad size wahi rakho.",
+"Kisan fasal kaat ke usi din dobara kaatne nahi jata. Aaj ki fasal kat gayi.",
+"Imran ne profit ka ek hissa alag nikaal diya. Pehli baar usse kamai asli lagi, sirf screen ka number nahi."],
+loss:["Deepak ka stop-loss laga. Usne double lot se wapas lena chaha. Chhota loss hafte bhar ka loss ban gaya.",
+"Ek batsman out hone ke baad dobara bat le ke maidan mein nahi ghusta. Aaj ki innings ko jaisa hai waisa rehne do.",
+"Neha ne loss ke baad laptop band kiya aur 30 minute chali. Lauti to dikha ki agla setup tha hi nahi.",
+"Gusse mein gaadi tez chalane se manzil paas nahi aati. Loss ke baad jaldi wahi kaam karti hai.",
+"Salim ne har loss ki wajah likhi. Ek mahine baad pata chala aadhe loss ek hi galti se the.",
+"Dukandaar ka ek din ghata hota hai to dukaan jua nahi banti. Agle din wahi bhaav, wahi hisaab."],
+flat:["Shikari ghanton baitha rehta hai, goli ek baar chalata hai. Aaj ka intezaar bhi kaam hai.",
+"Priya ne aaj koi trade nahi liya kyunki setup nahi tha. Capital poora bacha.",
+"Bore hona signal nahi hai. Chart band karo, ek page padho.",
+"Bus chhoot gayi to agli aayegi. Peeche bhaagne wala girta hai.",
+"Farhan ne trade se pehle teen line likhi: kyun, kahan galat, kitna risk. Likh nahi paya to liya nahi.",
+"Darr lag raha ho to size bada hai, ya setup samajh nahi aaya."]};
