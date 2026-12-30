@@ -1,0 +1,27 @@
+<!doctype html><html lang="hi-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trade Guru</title><link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.json"></head><body>
+<header><h1>Trade Guru</h1><select id="mkt"><option value="india">India ₹</option><option value="gold">Gold $</option><option value="crypto">Crypto $</option></select></header>
+<main>
+<section id="home" class="tab on"><div id="signal"></div><div id="stats"></div><h2>Aaj ka sabak</h2><article id="lesson"></article><button id="next">Naya sabak</button></section>
+<section id="check" class="tab"><h2>Trade se pehle</h2><form id="pre">
+<label>EMA trend<select name="ema"><option value="">Chuno</option><option>Upar</option><option>Neeche</option><option>Sideways</option></select></label>
+<label>Direction<select name="side"><option>Buy</option><option>Sell</option></select></label>
+<label>Setup<input name="setup" required placeholder="Breakout, pullback, range"></label>
+<label>Entry<input name="entry" type="number" step="any" required></label>
+<label>Stop-loss<input name="sl" type="number" step="any" required></label>
+<label>Mann kaisa hai<select name="mood"><option>Shaant</option><option>Dar</option><option>FOMO</option><option>Loss recover karna hai</option><option>Bore ho raha hoon</option></select></label>
+<button>Check karo</button></form><p id="verdict" role="status"></p></section>
+<section id="log" class="tab"><h2>Trade likho</h2><form id="trade">
+<label>Setup<input name="setup" required></label><label>Entry<input name="entry" type="number" step="any" required></label><label>Exit<input name="exit" type="number" step="any" required></label>
+<label>Profit ya loss (loss mein - lagao, charges ke baad)<input name="pnl" type="number" step="any" required></label>
+<label>Plan follow kiya?<select name="plan"><option>Haan</option><option>Nahi</option></select></label>
+<label>Note<textarea name="note"></textarea></label><label>Screenshot<input name="shot" type="file" accept="image/*"></label>
+<button>Trade save karo</button></form><p id="coach" role="status"></p></section>
+<section id="book" class="tab"><h2>Journal</h2><input id="find" placeholder="Setup dhoondo"><div id="months"></div><div id="list"></div></section>
+<section id="set" class="tab"><h2>Rules</h2><form id="rules">
+<label>Starting capital<input name="cap" type="number" step="any"></label><label>Har trade ka risk %<input name="risk" type="number" step="any" min="0.1"></label>
+<label>Din mein max trades<input name="max" type="number" min="1"></label><label>Din ka max loss %<input name="loss" type="number" step="any" min="0.1"></label>
+<label>Din ka profit, jahan rukna hai<input name="target" type="number" step="any"></label><button>Rules save karo</button></form>
+<button id="backup">Backup download karo</button><label>Backup wapas laao<input id="restore" type="file" accept=".json"></label></section>
+</main>
+<nav><button data-t="home" class="on">Aaj</button><button data-t="check">Check</button><button data-t="log">Likho</button><button data-t="book">Journal</button><button data-t="set">Rules</button></nav>
+<script src="lessons.js"></script><script src="app.js"></script></body></html>
